@@ -1,0 +1,18 @@
+[package]
+name = "ara1399"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1399 Supreme Culture Hub - catalog of the ARA 13xx family, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1399"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1399"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
